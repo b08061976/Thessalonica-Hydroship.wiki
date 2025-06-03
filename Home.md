@@ -42,6 +42,20 @@ A downstream SMS Hydrogen Refinery Hub is located in shallow waters closer to th
 
 3. The SMS Hydrogen refinery hub is also capable of storing different refined products (e-methanol, e-ammonia, SAF) on this floating SMS Hydrogen platform. 
 
+Notes:
+
+Based on the above functions, it seems that the economic advantages will be as follows:
+
+SMS Hydrogen refinery hub developed by 5M Renewables is a coastal floating platform that is designed to receive renewable hydrogen from any offshore production and convert this hydrogen into efuels and chemicals such as e-methanol, ammonia and SAFs.
+
+Why and what are its core advantages?
+
+1. No land use allows for rapid deployment anywhere.
+2. Modularization of onboard equipment on each SMS Hydrogen platform streamlines cost of build.
+3. Ability for integration of separate renewable power sources from offshore wind, tidal and floating solar PV grids.
+4. Scalability and plant process flexibility as additional modules can be operationally linked to the SMS Hydrogen platform, for instance, incremental floating storage of refined product such as methanol tanks.
+5. When both Thessalonica Hydroship and SMS Hydrogen Refinery Hub are operated together, this is likely to become a highly organized and developed energy infrastructure system that can handle both the upstream and downstream processing of using renewable energy and non-fossil carbon dioxide sources to generate both transition fuels like RFNBO non-fossil CNG / LNG, and future net zero fuels such as compressed or liquid hydrogen, e-ammonia.
+
 Status Update:
 
 Reference to footnotes and external URL links for more detailed information.
