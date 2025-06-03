@@ -17,3 +17,17 @@ Why? Because brine contains valuable resources such as lithium, manganese, rare 
 By recovering these, Thessalonica Hydroship produces compressed hydrogen or compressed NON-FOSSIL natural gas at highly competitive prices for today's massive energy demand. 
 
 The DNA of each Thessalonica Hydroship is simple. No more fossil fuels. Recycle. Carbon Neutral. Resilient Energy.
+
+Links:
+
+Medium.com : https://medium.com/@thessalonicaHydroship
+
+Youtube : https://www.youtube.com/@thessalonicahydroship
+
+Linkedin : https://www.linkedin.com/company/thessalonica-hydroship
+
+Facebook : https://www.facebook.com/people/Thessalonica-Hydroship/61576567121390/
+
+X : https://x.com/HydroshipT
+
+Corporate : https://www.thessalonicahydroship.com/
